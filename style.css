@@ -490,6 +490,23 @@ a {
     background: radial-gradient(circle at 70% 40%, #5b1017, #1b1014 60%, #09090b);
 }
 
+/* Culture Boat Project Art */
+
+.culture-art {
+    background:
+        radial-gradient(
+            circle at 70% 40%,
+            #d4a84f,
+            #173b63 60%,
+            #071426
+        );
+}
+
+.culture-mark {
+    font: 800 8rem Manrope;
+    color: #f4c66a;
+    text-shadow: 0 10px 30px #f4c66a70;
+}
 .netflix-mark {
     font: 800 8rem Manrope;
     color: #e50914;
