@@ -550,7 +550,7 @@ a {
     flex-wrap: wrap;
 }
 
-.tags span {
+.project-tags span {
     background: #eff6ff;
     color: #1d4ed8;
     padding: 5px 9px;
